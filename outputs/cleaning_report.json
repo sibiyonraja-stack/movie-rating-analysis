@@ -1,0 +1,53 @@
+{
+  "raw_row_count": 122,
+  "cleaned_row_count": 121,
+  "duplicate_title_year_found": 1,
+  "rows_removed": 1,
+  "missing_values_before": {
+    "movie_id": 0,
+    "title": 0,
+    "release_year": 0,
+    "genre": 0,
+    "director": 1,
+    "mpaa_rating": 0,
+    "runtime_min": 0,
+    "budget_musd": 1,
+    "box_office_musd": 9,
+    "imdb_rating": 0,
+    "rotten_tomatoes_pct": 1,
+    "votes_k": 0,
+    "streaming_platform": 0,
+    "synopsis": 0
+  },
+  "missing_values_after": {
+    "movie_id": 0,
+    "title": 0,
+    "release_year": 0,
+    "decade": 0,
+    "genre": 0,
+    "primary_genre": 0,
+    "genre_count": 0,
+    "director": 0,
+    "mpaa_rating": 0,
+    "runtime_min": 0,
+    "budget_musd": 0,
+    "box_office_musd": 0,
+    "has_box_office": 0,
+    "roi_ratio": 0,
+    "imdb_rating": 0,
+    "rotten_tomatoes_pct": 0,
+    "critic_audience_gap": 0,
+    "rating_tier": 0,
+    "is_high_rated": 0,
+    "votes_k": 0,
+    "streaming_platform": 0,
+    "synopsis": 0
+  },
+  "cleaning_steps_applied": [
+    "Removed duplicate movie_id and (title, release_year) entries",
+    "Imputed missing director ('Unknown'), mpaa_rating ('NR'), and streaming_platform ('Other')",
+    "Imputed missing budget_musd, runtime_min, votes_k, and rotten_tomatoes_pct with dataset medians",
+    "Standardized streaming-only missing box_office_musd to 0.0 with a has_box_office indicator flag",
+    "Engineered decade, primary_genre, genre_count, roi_ratio, critic_audience_gap, rating_tier, and is_high_rated"
+  ]
+}

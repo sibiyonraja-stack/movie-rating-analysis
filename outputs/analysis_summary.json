@@ -1,0 +1,182 @@
+{
+  "total_movies": 121,
+  "high_rated_pct": 51.2,
+  "imdb_stats": {
+    "mean": 7.16,
+    "median": 7.5,
+    "std": 1.32,
+    "min": 2.8,
+    "max": 9.3,
+    "q25": 6.2,
+    "q75": 8.2
+  },
+  "rotten_tomatoes_stats": {
+    "mean": 70.0,
+    "median": 86.0,
+    "min": 3.0,
+    "max": 100.0
+  },
+  "correlations_with_imdb": {
+    "rotten_tomatoes_pct": 0.871,
+    "budget_musd": -0.275,
+    "runtime_min": 0.318,
+    "log_votes_k": 0.779
+  },
+  "rating_tier_distribution": [
+    {
+      "tier": "Acclaimed (8.0+)",
+      "count": 44
+    },
+    {
+      "tier": "Mixed (5.5\u20136.9)",
+      "count": 35
+    },
+    {
+      "tier": "Solid (7.0\u20137.9)",
+      "count": 28
+    },
+    {
+      "tier": "Low (<5.5)",
+      "count": 14
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "Adventure",
+      "count": 58,
+      "avg_imdb": 6.78
+    },
+    {
+      "genre": "Action",
+      "count": 58,
+      "avg_imdb": 6.61
+    },
+    {
+      "genre": "Drama",
+      "count": 57,
+      "avg_imdb": 7.65
+    },
+    {
+      "genre": "Comedy",
+      "count": 31,
+      "avg_imdb": 6.93
+    },
+    {
+      "genre": "Sci-Fi",
+      "count": 30,
+      "avg_imdb": 6.97
+    },
+    {
+      "genre": "Thriller",
+      "count": 19,
+      "avg_imdb": 7.19
+    },
+    {
+      "genre": "Crime",
+      "count": 18,
+      "avg_imdb": 7.91
+    },
+    {
+      "genre": "Animation",
+      "count": 14,
+      "avg_imdb": 7.9
+    },
+    {
+      "genre": "Fantasy",
+      "count": 14,
+      "avg_imdb": 6.47
+    },
+    {
+      "genre": "Mystery",
+      "count": 9,
+      "avg_imdb": 7.12
+    }
+  ],
+  "decade_trends": [
+    {
+      "decade": 1970,
+      "count": 1,
+      "avg_imdb": 9.2,
+      "avg_rt": 97.0
+    },
+    {
+      "decade": 1990,
+      "count": 13,
+      "avg_imdb": 8.62,
+      "avg_rt": 90.6
+    },
+    {
+      "decade": 2000,
+      "count": 12,
+      "avg_imdb": 8.16,
+      "avg_rt": 88.7
+    },
+    {
+      "decade": 2010,
+      "count": 35,
+      "avg_imdb": 7.19,
+      "avg_rt": 67.3
+    },
+    {
+      "decade": 2020,
+      "count": 60,
+      "avg_imdb": 6.6,
+      "avg_rt": 63.0
+    }
+  ],
+  "platform_summary": [
+    {
+      "streaming_platform": "Max",
+      "count": 32,
+      "avg_imdb": 7.37
+    },
+    {
+      "streaming_platform": "Disney+",
+      "count": 22,
+      "avg_imdb": 7.34
+    },
+    {
+      "streaming_platform": "Netflix",
+      "count": 20,
+      "avg_imdb": 6.51
+    },
+    {
+      "streaming_platform": "Paramount+",
+      "count": 15,
+      "avg_imdb": 7.69
+    },
+    {
+      "streaming_platform": "Peacock",
+      "count": 15,
+      "avg_imdb": 6.97
+    },
+    {
+      "streaming_platform": "Prime Video",
+      "count": 7,
+      "avg_imdb": 6.86
+    },
+    {
+      "streaming_platform": "Hulu",
+      "count": 6,
+      "avg_imdb": 7.38
+    },
+    {
+      "streaming_platform": "Apple TV+",
+      "count": 3,
+      "avg_imdb": 6.47
+    },
+    {
+      "streaming_platform": "Showtime",
+      "count": 1,
+      "avg_imdb": 7.8
+    }
+  ],
+  "key_insights": [
+    "Dataset contains 121 unique movies with mean IMDb rating 7.16 (median 7.5, range 2.8\u20139.3).",
+    "High-rated films (IMDb \u2265 7.5) make up 51.2% of the catalog.",
+    "Critic scores (Rotten Tomatoes) and audience scores (IMDb) correlate strongly (r = 0.871), while budget shows weak/negative correlation with rating (r = -0.275).",
+    "Runtime correlates positively with IMDb rating (r = 0.318); longer films tend to score higher in this catalog.",
+    "Among top genres, 'Crime' leads in average IMDb score (7.91).",
+    "'Max' hosts the largest share of titles (32 movies)."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "classification_task": {
+    "target": "High-Rated Movie (1 = IMDb >= 7.5, 0 = IMDb < 7.5)",
+    "train_samples": 97,
+    "test_samples": 24,
+    "features_used": [
+      "release_year",
+      "runtime_min",
+      "budget_musd",
+      "log_votes_k",
+      "genre_count",
+      "mpaa_PG-13",
+      "mpaa_R",
+      "mpaa_PG",
+      "mpaa_G",
+      "platform_Max",
+      "platform_Disney+",
+      "platform_Netflix",
+      "platform_Paramount+",
+      "platform_Peacock",
+      "genre_Drama",
+      "genre_Action",
+      "genre_Adventure",
+      "genre_Comedy",
+      "genre_Sci-Fi",
+      "genre_Thriller",
+      "genre_Crime",
+      "genre_Animation",
+      "genre_Fantasy",
+      "genre_Romance",
+      "genre_Mystery",
+      "genre_Biography"
+    ],
+    "logistic_regression": {
+      "accuracy": 0.7917,
+      "precision": 0.8182,
+      "recall": 0.75,
+      "f1_score": 0.7826,
+      "confusion_matrix": {
+        "tn": 10,
+        "fp": 2,
+        "fn": 3,
+        "tp": 9
+      }
+    },
+    "naive_bayes": {
+      "accuracy": 0.8333,
+      "precision": 0.9,
+      "recall": 0.75,
+      "f1_score": 0.8182,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 1,
+        "fn": 3,
+        "tp": 9
+      }
+    },
+    "top_feature_weights": [
+      {
+        "feature": "log_votes_k",
+        "weight": 2.257,
+        "abs_weight": 2.257
+      },
+      {
+        "feature": "platform_Netflix",
+        "weight": -1.9785,
+        "abs_weight": 1.9785
+      },
+      {
+        "feature": "runtime_min",
+        "weight": 1.4428,
+        "abs_weight": 1.4428
+      },
+      {
+        "feature": "budget_musd",
+        "weight": -1.1628,
+        "abs_weight": 1.1628
+      },
+      {
+        "feature": "genre_count",
+        "weight": -1.0627,
+        "abs_weight": 1.0627
+      },
+      {
+        "feature": "platform_Disney+",
+        "weight": 0.8818,
+        "abs_weight": 0.8818
+      },
+      {
+        "feature": "mpaa_PG-13",
+        "weight": -0.7663,
+        "abs_weight": 0.7663
+      },
+      {
+        "feature": "genre_Action",
+        "weight": -0.6624,
+        "abs_weight": 0.6624
+      },
+      {
+        "feature": "genre_Thriller",
+        "weight": -0.6597,
+        "abs_weight": 0.6597
+      },
+      {
+        "feature": "genre_Adventure",
+        "weight": -0.5441,
+        "abs_weight": 0.5441
+      },
+      {
+        "feature": "mpaa_PG",
+        "weight": 0.5032,
+        "abs_weight": 0.5032
+      },
+      {
+        "feature": "genre_Fantasy",
+        "weight": -0.4866,
+        "abs_weight": 0.4866
+      }
+    ]
+  },
+  "regression_task": {
+    "target": "IMDb Rating (1.0 - 10.0)",
+    "train_samples": 97,
+    "test_samples": 24,
+    "ridge_regression": {
+      "mae_rating": 0.494,
+      "rmse_rating": 0.617,
+      "r2_score": 0.7931
+    },
+    "mean_baseline": {
+      "mae_rating": 1.252,
+      "rmse_rating": 1.372,
+      "r2_score": -0.0232
+    },
+    "sample_predictions": [
+      {
+        "title": "The Marvels",
+        "actual_imdb": 5.5,
+        "predicted_imdb": 5.5
+      },
+      {
+        "title": "Parasite",
+        "actual_imdb": 8.5,
+        "predicted_imdb": 8.43
+      },
+      {
+        "title": "Kingdom of the Planet of the Apes",
+        "actual_imdb": 6.9,
+        "predicted_imdb": 6.2
+      },
+      {
+        "title": "La La Land",
+        "actual_imdb": 8.0,
+        "predicted_imdb": 7.38
+      },
+      {
+        "title": "Spider-Man: Into the Spider-Verse",
+        "actual_imdb": 8.4,
+        "predicted_imdb": 7.75
+      },
+      {
+        "title": "The Matrix",
+        "actual_imdb": 8.7,
+        "predicted_imdb": 8.49
+      },
+      {
+        "title": "Schindler's List",
+        "actual_imdb": 9.0,
+        "predicted_imdb": 9.49
+      },
+      {
+        "title": "The Silence of the Lambs",
+        "actual_imdb": 8.6,
+        "predicted_imdb": 8.51
+      }
+    ]
+  }
+}
